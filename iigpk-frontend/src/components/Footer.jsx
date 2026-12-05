@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 import YT from '../assets/youtube.png';
 
 const LOGO_URL =
-  "https://ecomexpanding.com/iigpk/wp-content/uploads/2024/01/iigpk-logo.png";
+  "https://res.cloudinary.com/dox58sidi/image/upload/v1796494902/Picsart_26-12-05_23-20-10-485_nfabf3.png";
 
   const open = (link) => {
     window.open(link, '_blank');
@@ -14,7 +14,9 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-5 sm:px-8 py-14 grid gap-10 sm:grid-cols-2">
         <div>
           <div className="flex items-center justify-center sm:justify-start"> 
-          <img src={LOGO_URL} alt="IIGPK logo" className="h-12 w-auto object-contain mb-4 bg-white rounded-md p-1" />
+            <NavLink to="/" onClick={() => setOpen(false)}>
+              <img src={LOGO_URL} alt="IIGPK logo" className="h-12 w-auto object-contain mb-4 bg-white rounded-md p-1" />
+            </NavLink>
           <img src={YT} width={40} height={40} className='mx-3 mb-3 cursor-pointer'
           //  onClick={() => open('https://www.youtube.com/@IIGOFFICIAL')}
             />

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { NavLink } from "react-router-dom";
 
 const LOGO_URL =
-  "https://ecomexpanding.com/iigpk/wp-content/uploads/2024/01/iigpk-logo.png";
+  "https://res.cloudinary.com/dox58sidi/image/upload/v1796494902/Picsart_26-12-05_23-20-10-485_nfabf3.png";
 
 const links = [
   { to: "/", label: "Home" },
